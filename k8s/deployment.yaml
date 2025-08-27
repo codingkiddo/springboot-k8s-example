@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: your-registry/springboot-k8s-example:1.0.0
+          image: codingkiddo/springboot-k8s-example:1.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080

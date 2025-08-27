@@ -16,6 +16,6 @@ resources:
   - ingress.yaml
 
 images:
-  - name: your-registry/springboot-k8s-example
-    newName: your-registry/springboot-k8s-example
+  - name: codingkiddo/springboot-k8s-example
+    newName: codingkiddo/springboot-k8s-example
     newTag: "1.0.0"
