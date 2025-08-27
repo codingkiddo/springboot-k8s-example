@@ -1,0 +1,21 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: demo
+
+commonLabels:
+  app.kubernetes.io/name: springboot-k8s-example
+
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - secret.yaml
+  - deployment.yaml
+  - service.yaml
+  - hpa.yaml
+  - ingress.yaml
+
+images:
+  - name: your-registry/springboot-k8s-example
+    newName: your-registry/springboot-k8s-example
+    newTag: "1.0.0"
